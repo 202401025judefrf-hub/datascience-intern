@@ -1,4 +1,4 @@
-ris Flower Classification 🌸
+Iris Flower Classification 
 
 Project Objective
 
